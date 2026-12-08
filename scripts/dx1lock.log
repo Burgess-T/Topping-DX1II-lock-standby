@@ -1,0 +1,10 @@
+2026-12-08 20:31:24  start: locked=False dryrun=False pollMs=400
+2026-12-08 20:38:52  LOCK -> STANDBY (flags=0)
+2026-12-08 20:38:59  UNLOCK -> WAKE (flags=1)
+2026-12-08 20:41:14  start: locked=False dryrun=False pollMs=1000
+2026-12-08 20:48:03  start: locked=False dryrun=False pollMs=1000
+2026-12-08 21:33:44  LOCK -> STANDBY (flags=0)
+2026-12-08 21:33:48  UNLOCK -> WAKE (flags=1)
+2026-12-08 21:38:21  start: locked=False dryrun=False pollMs=1000
+2026-12-08 21:38:27  LOCK -> STANDBY (flags=0)
+2026-12-08 21:38:30  UNLOCK -> WAKE (flags=1)
